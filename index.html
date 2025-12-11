@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plantel de Jogadores</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <h1>Cadastro de Jogadores</h1>
+
+    <div class="cadastroJogador">
+      <input
+        type="text"
+        id="nomeJogador"
+        placeholder="Nome do Jogador"
+      /><br /><br />
+      <input
+        type="text"
+        id="numeroCamisa"
+        placeholder="Número da camisa"
+      /><br /><br />
+    </div>
+
+    <div class="botoes_cadastro">
+      <button onclick="cadastrar()">Cadastrar</button>
+      <button onclick="listar()">Listar Todos</button>
+    </div>
+
+    <h2>Jogadores cadastrados:</h2>
+    <div id="lista"></div>
+
+    <div id="modal-editar" class="modal">
+      <div class="modal-content">
+        <h3>Editar Jogador</h3>
+
+        <label>Nome:</label>
+        <input type="text" id="editNome" />
+
+        <label>N° Camisa:</label>
+        <input type="text" id="editNumero" />
+
+        <div class="modal-buttons">
+          <button onclick="salvarEdicao()">Salvar</button>
+          <button class="cancel" onclick="fecharEditar()">Cancelar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-excluir" class="modal">
+      <div class="modal-content">
+        <h3>Excluir Jogadores</h3>
+        <p>Tem certeza que deseja excluir este Jogador</p>
+
+        <div class="modal-buttons">
+          <button onclick="confirmarExclusao()">Excluir</button>
+          <button class="cancel" onclick="fecharExcluir()">Cancelar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
